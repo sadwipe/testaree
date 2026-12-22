@@ -1,0 +1,24 @@
+{
+  "name": "testaree",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "build": "echo 'built'",
+    "test": "node ./tests/dummy.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sadwipe/testaree.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sadwipe/testaree/issues"
+  },
+  "homepage": "https://github.com/sadwipe/testaree#readme"
+}
