@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   options {
-    timestamp()
+    timestamps()
   }
 
   stages {
@@ -27,7 +27,7 @@ pipeline {
 
   post {
     always {
-      cleanWs
+      sh 'make clean || true'
     }
   }
 }
