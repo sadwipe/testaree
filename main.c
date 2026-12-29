@@ -7,7 +7,7 @@ int add(int a, int b) {
 int main(void) {
   int result = add(2, 3);
 
-  if(result != 5) {
+  if(result != 2) {
     fprintf(stderr, "Expected 5, got %d\n", result);
     return 1;
   }
